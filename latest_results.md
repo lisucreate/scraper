@@ -1,6 +1,6 @@
 # Latest job matches
 
-18 current matches. Marked NEW when first alerted in the most recent run.
+17 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
@@ -19,7 +19,6 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 |  | [Contract Senior Content Designer](https://himalayas.app/companies/fueled/jobs/contract-senior-content-designer?utm_source=api) | Fueled | Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United States, United States Minor Outlying Islands (remote) | - | 2026-11-19 |
 |  | [Technical Author (multiple roles and seniority levels)](https://himalayas.app/companies/canonical/jobs/technical-author-multiple-roles-and-seniority-levels?utm_source=api) | Canonical | Worldwide (remote) | - | 2026-11-19 |
 |  | [Content Strategist](https://himalayas.app/companies/ratehub-ca/jobs/content-strategist?utm_source=api) | Ratehub.ca | Canada (remote) | CAD 75,000-100,000 annual | 2026-11-01 |
-|  | [Sr. Technical Editor (Remote, CAN)](https://himalayas.app/companies/crowdstrike/jobs/sr-technical-editor-remote-can?utm_source=api) | Crowdstrike | Canada (remote) | CAD 90,000-135,000 annual | 2026-10-19 |
 |  | [Sr. Technical Editor](https://himalayas.app/companies/crowdstrike/jobs/sr-technical-editor?utm_source=api) | Crowdstrike | Canada (remote) | CAD 90,000-135,000 annual | 2026-10-18 |
 |  | [Senior Information Architect /Data Engineer (Remote  Initially)](https://himalayas.app/companies/my-recruiter-inc/jobs/senior-information-architect-data-engineer-remote-initially?utm_source=api) | My Recruiter Inc. | Canada (remote) | - | 2026-10-18 |
 |  | [Technical Content Engineer](https://himalayas.app/companies/nango/jobs/technical-content-engineer-4856715949?utm_source=api) | Nango | Argentina, Brazil, Canada, Chile, Mexico, Switzerland, United Kingdom, United States, Uruguay (remote) | - | 2026-10-12 |
