@@ -1,6 +1,6 @@
 # Latest job matches
 
-17 current matches. Marked NEW when first alerted in the most recent run.
+16 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
@@ -21,4 +21,3 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 |  | [Content Strategist](https://himalayas.app/companies/ratehub-ca/jobs/content-strategist?utm_source=api) | Ratehub.ca | Canada (remote) | CAD 75,000-100,000 annual | 2026-11-01 |
 |  | [Sr. Technical Editor](https://himalayas.app/companies/crowdstrike/jobs/sr-technical-editor?utm_source=api) | Crowdstrike | Canada (remote) | CAD 90,000-135,000 annual | 2026-10-18 |
 |  | [Senior Information Architect /Data Engineer (Remote  Initially)](https://himalayas.app/companies/my-recruiter-inc/jobs/senior-information-architect-data-engineer-remote-initially?utm_source=api) | My Recruiter Inc. | Canada (remote) | - | 2026-10-18 |
-|  | [Technical Content Engineer](https://himalayas.app/companies/nango/jobs/technical-content-engineer-4856715949?utm_source=api) | Nango | Argentina, Brazil, Canada, Chile, Mexico, Switzerland, United Kingdom, United States, Uruguay (remote) | - | 2026-10-12 |
