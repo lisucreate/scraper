@@ -1,6 +1,6 @@
 # Latest job matches
 
-17 current matches. Marked NEW when first alerted in the most recent run.
+16 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
@@ -14,7 +14,6 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 |  | [Co-Founder & CEO - AI Content Intelligence for Professional Services](https://himalayas.app/companies/futuresight/jobs/co-founder-ceo-ai-content-intelligence-for-professional-services-4116413184?utm_source=api) | FutureSight | Canada (remote) | - | 2026-11-19 |
 |  | [Global Director of Impact & Knowledge Management](https://himalayas.app/companies/new-energy-nexus/jobs/global-director-of-impact-knowledge-management?utm_source=api) | New Energy Nexus | Canada (remote) | - | 2026-11-19 |
 |  | [Senior Principal Content Strategist, Autodesk Assistant](https://himalayas.app/companies/autodesk/jobs/senior-principal-content-strategist-autodesk-assistant?utm_source=api) | Autodesk | Canada, United States (remote) | USD 157,000-281,930 annual | 2026-11-19 |
-|  | [Associate Director, Content Strategy](https://himalayas.app/companies/verndale/jobs/associate-director-content-strategy?utm_source=api) | Verndale | Canada (remote) | - | 2026-11-19 |
 |  | [Content Designer | LATAM](https://himalayas.app/companies/fueled/jobs/content-designer-latam?utm_source=api) | Fueled | Argentina, Belize, Bermuda, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Pierre and Miquelon, Suriname, United States, United States Minor Outlying Islands, Uruguay, Venezuela (remote) | - | 2026-11-19 |
 |  | [Bilingual Content Designer](https://himalayas.app/companies/platotech/jobs/bilingual-content-designer?utm_source=api) | PLATO | Canada (remote) | - | 2026-11-19 |
 |  | [Contract Senior Content Designer](https://himalayas.app/companies/fueled/jobs/contract-senior-content-designer?utm_source=api) | Fueled | Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United States, United States Minor Outlying Islands (remote) | - | 2026-11-19 |
