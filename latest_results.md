@@ -5,6 +5,7 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
 |---|---|---|---|---|---|
+|  | [Bilingual Content Designer](https://himalayas.app/companies/platotech/jobs/bilingual-content-designer?utm_source=api) | PLATO | Canada (remote) | CAD 80-100 hourly | 2026-11-28 |
 |  | [Systems, Knowledge Management & Procurement Officer (Consultancy)](https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy?utm_source=api) | Aflatoun International | Worldwide (remote) | EUR 2,234-2,444 monthly | 2026-11-25 |
 |  | [Knowledge Management and Learning Advisor (E-Volunteer)](https://himalayas.app/companies/cuso-international/jobs/knowledge-management-and-learning-advisor-e-volunteer?utm_source=api) | Cuso International | Canada (remote) | - | 2026-11-20 |
 |  | [Staff Technical Writer](https://himalayas.app/companies/gitlab-com/jobs/staff-technical-writer?utm_source=api) | GitLab | Canada, Poland, United Kingdom, United States (remote) | USD 139,200-235,200 annual | 2026-11-19 |
@@ -15,7 +16,6 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 |  | [Global Director of Impact & Knowledge Management](https://himalayas.app/companies/new-energy-nexus/jobs/global-director-of-impact-knowledge-management?utm_source=api) | New Energy Nexus | Canada (remote) | - | 2026-11-19 |
 |  | [Senior Principal Content Strategist, Autodesk Assistant](https://himalayas.app/companies/autodesk/jobs/senior-principal-content-strategist-autodesk-assistant?utm_source=api) | Autodesk | Canada, United States (remote) | USD 157,000-281,930 annual | 2026-11-19 |
 |  | [Content Designer | LATAM](https://himalayas.app/companies/fueled/jobs/content-designer-latam?utm_source=api) | Fueled | Argentina, Belize, Bermuda, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Pierre and Miquelon, Suriname, United States, United States Minor Outlying Islands, Uruguay, Venezuela (remote) | - | 2026-11-19 |
-|  | [Bilingual Content Designer](https://himalayas.app/companies/platotech/jobs/bilingual-content-designer?utm_source=api) | PLATO | Canada (remote) | - | 2026-11-19 |
 |  | [Contract Senior Content Designer](https://himalayas.app/companies/fueled/jobs/contract-senior-content-designer?utm_source=api) | Fueled | Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United States, United States Minor Outlying Islands (remote) | - | 2026-11-19 |
 |  | [Technical Author (multiple roles and seniority levels)](https://himalayas.app/companies/canonical/jobs/technical-author-multiple-roles-and-seniority-levels?utm_source=api) | Canonical | Worldwide (remote) | - | 2026-11-19 |
 |  | [Content Strategist](https://himalayas.app/companies/ratehub-ca/jobs/content-strategist?utm_source=api) | Ratehub.ca | Canada (remote) | CAD 75,000-100,000 annual | 2026-11-01 |
