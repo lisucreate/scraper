@@ -1,10 +1,11 @@
 # Latest job matches
 
-13 current matches. Marked NEW when first alerted in the most recent run.
+14 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
 |---|---|---|---|---|---|
+|  | [Knowledge Management Analyst](https://himalayas.app/companies/draftkings-inc/jobs/knowledge-management-analyst?utm_source=api) | DraftKings Inc. | Canada (remote) | - | 2026-12-04 |
 |  | [Content Designer - Editorial Specialist - AI Trainer](https://himalayas.app/companies/mercor/jobs/content-designer-editorial-specialist-ai-trainer?utm_source=api) | Mercor | Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam (remote) | USD 75-75 hourly | 2026-12-02 |
 |  | [HR Knowledge Management Specialist](https://himalayas.app/companies/mercor/jobs/hr-knowledge-management-specialist?utm_source=api) | Mercor | Canada, United States (remote) | USD 70-90 hourly | 2026-12-01 |
 |  | [Content Designer | LATAM](https://himalayas.app/companies/fueled/jobs/content-designer-latam?utm_source=api) | Fueled | Argentina, Belize, Bermuda, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Pierre and Miquelon, Suriname, United States, United States Minor Outlying Islands, Uruguay, Venezuela (remote) | - | 2026-12-01 |
