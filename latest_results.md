@@ -1,6 +1,6 @@
 # Latest job matches
 
-15 current matches. Marked NEW when first alerted in the most recent run.
+13 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
@@ -14,9 +14,7 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 |  | [Systems, Knowledge Management & Procurement Officer (Consultancy)](https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy?utm_source=api) | Aflatoun International | Worldwide (remote) | EUR 2,234-2,444 monthly | 2026-11-25 |
 |  | [Knowledge Management and Learning Advisor (E-Volunteer)](https://himalayas.app/companies/cuso-international/jobs/knowledge-management-and-learning-advisor-e-volunteer?utm_source=api) | Cuso International | Canada (remote) | - | 2026-11-20 |
 |  | [Staff Technical Writer](https://himalayas.app/companies/gitlab-com/jobs/staff-technical-writer?utm_source=api) | GitLab | Canada, Poland, United Kingdom, United States (remote) | USD 139,200-235,200 annual | 2026-11-19 |
-|  | [Director of AI Content Systems, Marketing](https://himalayas.app/companies/time-doctor/jobs/director-of-ai-content-systems-marketing?utm_source=api) | Time Doctor | Canada, United States (remote) | - | 2026-11-19 |
 |  | [Technical Writer/ Editor - Remote , Contract](https://himalayas.app/companies/xperteez-technology/jobs/technical-writer-editor-remote-contract?utm_source=api) | Xperteez Technology | Canada, United Kingdom, United States (remote) | - | 2026-11-19 |
-|  | [Co-Founder & CEO - AI Content Intelligence for Professional Services](https://himalayas.app/companies/futuresight/jobs/co-founder-ceo-ai-content-intelligence-for-professional-services-4116413184?utm_source=api) | FutureSight | Canada (remote) | - | 2026-11-19 |
 |  | [Senior Principal Content Strategist, Autodesk Assistant](https://himalayas.app/companies/autodesk/jobs/senior-principal-content-strategist-autodesk-assistant?utm_source=api) | Autodesk | Canada, United States (remote) | USD 157,000-281,930 annual | 2026-11-19 |
 |  | [Technical Author (multiple roles and seniority levels)](https://himalayas.app/companies/canonical/jobs/technical-author-multiple-roles-and-seniority-levels?utm_source=api) | Canonical | Worldwide (remote) | - | 2026-11-19 |
 |  | [Senior Information Architect /Data Engineer (Remote  Initially)](https://himalayas.app/companies/my-recruiter-inc/jobs/senior-information-architect-data-engineer-remote-initially?utm_source=api) | My Recruiter Inc. | Canada (remote) | - | 2026-10-18 |
