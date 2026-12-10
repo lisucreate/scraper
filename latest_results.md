@@ -1,10 +1,11 @@
 # Latest job matches
 
-15 current matches. Marked NEW when first alerted in the most recent run.
+16 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
 |---|---|---|---|---|---|
+|  | [Content Designer - remote contract](https://himalayas.app/companies/platotech/jobs/content-designer-remote-contract?utm_source=api) | PLATO | Canada (remote) | - | 2026-12-10 |
 |  | [Digital Communications & Content Strategy Advisor (E-Volunteer)](https://himalayas.app/companies/cuso-international/jobs/digital-communications-content-strategy-advisor-e-volunteer?utm_source=api) | Cuso International | Canada (remote) | - | 2026-12-07 |
 |  | [Technical Writer/ Editor - Remote , Contract](https://himalayas.app/companies/xperteez-technology/jobs/technical-writer-editor-remote-contract?utm_source=api) | Xperteez Technology | Canada, United Kingdom, United States (remote) | - | 2026-12-06 |
 |  | [Co-Founder & CEO - AI Content Intelligence for Professional Services](https://himalayas.app/companies/futuresight/jobs/co-founder-ceo-ai-content-intelligence-for-professional-services?utm_source=api) | FutureSight | Canada (remote) | - | 2026-12-05 |
