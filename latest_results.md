@@ -1,6 +1,6 @@
 # Latest job matches
 
-17 current matches. Marked NEW when first alerted in the most recent run.
+16 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
@@ -17,7 +17,6 @@ Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 |  | [Content Designer - Editorial Specialist](https://himalayas.app/companies/mercor/jobs/content-designer-editorial-specialist?utm_source=api) | Mercor | Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam (remote) | USD 75-75 hourly | 2026-12-01 |
 |  | [Contract Senior Content Designer](https://himalayas.app/companies/fueled/jobs/contract-senior-content-designer?utm_source=api) | Fueled | Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United States, United States Minor Outlying Islands (remote) | - | 2026-12-01 |
 |  | [Bilingual Content Designer](https://himalayas.app/companies/platotech/jobs/bilingual-content-designer?utm_source=api) | PLATO | Canada (remote) | CAD 80-100 hourly | 2026-11-28 |
-|  | [Knowledge Management and Learning Advisor (E-Volunteer)](https://himalayas.app/companies/cuso-international/jobs/knowledge-management-and-learning-advisor-e-volunteer?utm_source=api) | Cuso International | Canada (remote) | - | 2026-11-20 |
 |  | [Staff Technical Writer](https://himalayas.app/companies/gitlab-com/jobs/staff-technical-writer?utm_source=api) | GitLab | Canada, Poland, United Kingdom, United States (remote) | USD 139,200-235,200 annual | 2026-11-19 |
 |  | [Senior Principal Content Strategist, Autodesk Assistant](https://himalayas.app/companies/autodesk/jobs/senior-principal-content-strategist-autodesk-assistant?utm_source=api) | Autodesk | Canada, United States (remote) | USD 157,000-281,930 annual | 2026-11-19 |
 |  | [Technical Author (multiple roles and seniority levels)](https://himalayas.app/companies/canonical/jobs/technical-author-multiple-roles-and-seniority-levels?utm_source=api) | Canonical | Worldwide (remote) | - | 2026-11-19 |
