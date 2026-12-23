@@ -1,11 +1,12 @@
 # Latest job matches
 
-16 current matches. Marked NEW when first alerted in the most recent run.
+17 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
 |---|---|---|---|---|---|
 |  | [Independent Contractor - Technical Writer](https://himalayas.app/companies/the-cwb-group/jobs/independent-contractor-technical-writer?utm_source=api) | The CWB Group | Canada (remote) | CAD 30-40 hourly | 2026-12-22 |
+|  | [Senior Information Architect /Data Engineer (Remote  Initially)](https://himalayas.app/companies/my-recruiter-inc/jobs/senior-information-architect-data-engineer-remote-initially?utm_source=api) | My Recruiter Inc. | Canada (remote) | - | 2026-12-17 |
 |  | [Technical Writer](https://himalayas.app/companies/tailscale/jobs/technical-writer?utm_source=api) | Tailscale | Canada (remote) | CAD 159,460-199,660 annual | 2026-12-12 |
 |  | [Content Designer - remote contract](https://himalayas.app/companies/platotech/jobs/content-designer-remote-contract?utm_source=api) | PLATO | Canada (remote) | - | 2026-12-10 |
 |  | [Digital Communications & Content Strategy Advisor (E-Volunteer)](https://himalayas.app/companies/cuso-international/jobs/digital-communications-content-strategy-advisor-e-volunteer?utm_source=api) | Cuso International | Canada (remote) | - | 2026-12-07 |
