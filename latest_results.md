@@ -1,10 +1,11 @@
 # Latest job matches
 
-15 current matches. Marked NEW when first alerted in the most recent run.
+16 current matches. Marked NEW when first alerted in the most recent run.
 Source: [Himalayas](https://himalayas.app) remote jobs open to Canada.
 
 | | Title | Company | Location | Pay | Posted |
 |---|---|---|---|---|---|
+|  | [Contract Senior Content Designer](https://himalayas.app/companies/fueled/jobs/contract-senior-content-designer?utm_source=api) | Fueled | Bermuda, Canada, Greenland, Mexico, Saint Pierre and Miquelon, United States, United States Minor Outlying Islands (remote) | - | 2026-12-31 |
 |  | [Independent Contractor - Technical Writer](https://himalayas.app/companies/the-cwb-group/jobs/independent-contractor-technical-writer?utm_source=api) | The CWB Group | Canada (remote) | CAD 30-40 hourly | 2026-12-22 |
 |  | [Senior Information Architect /Data Engineer (Remote  Initially)](https://himalayas.app/companies/my-recruiter-inc/jobs/senior-information-architect-data-engineer-remote-initially?utm_source=api) | My Recruiter Inc. | Canada (remote) | - | 2026-12-17 |
 |  | [Technical Writer](https://himalayas.app/companies/tailscale/jobs/technical-writer?utm_source=api) | Tailscale | Canada (remote) | CAD 159,460-199,660 annual | 2026-12-12 |
